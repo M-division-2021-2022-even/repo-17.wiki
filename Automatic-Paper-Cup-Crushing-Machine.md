@@ -1,4 +1,4 @@
-# Project management
+
 ## Automatic Paper Cup Crushing Machine
 ### Need Statement :-
 Many cafeteria workers or tea staller face the problem relating to paper cup because they have no such proper machine to dispose the paper cups.So they are in need of machine that crushes the cup.
