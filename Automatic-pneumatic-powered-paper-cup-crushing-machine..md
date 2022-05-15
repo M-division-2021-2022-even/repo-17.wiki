@@ -12,4 +12,4 @@ Shrinking, the initial volume of empty used paper cups down to 50% in a more eff
 
 #Link-https://youtu.be/LEhf5kJ7G9I,https://nevonprojects.com/automatic-pneumatic-powered-can-crusher-machine/
 
-
+https://i.ytimg.com/vi/tJ1GS_SEKN8/sddefault.jpg
