@@ -9,6 +9,7 @@ COMPONENTS:-
 5.Crusher
 6.Sensor
 7.Cup placer
+
 WORKING:-
 
 
