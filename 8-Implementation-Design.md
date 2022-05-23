@@ -16,4 +16,6 @@ The machine
 
 #### PAPER CUP CRUSHING MACHINE 3
 ![IMG_3791](https://user-images.githubusercontent.com/105209656/169780227-9bbb4427-86f5-4c92-9d86-5483cee65e18.jpg)
+# # # Automatic paper Cup Crushing Machine Design=4
+![IMG_20220523_143510](https://user-images.githubusercontent.com/105068878/169786323-969627c5-e43d-45b8-b5d9-f04aaab2d918.jpg)
 
