@@ -11,6 +11,7 @@ The machine has a Rotating wheel to rotate when the command to crush cups is pro
 ![WhatsApp Image 2022-05-22 at 10 31 26 PM (1)](https://user-images.githubusercontent.com/104989035/169769697-cf337389-76be-4b9f-9231-308ad83f36ca.jpeg)
 
 ## Working and the visualization of the machine
+The machine 
 
 
 #### PAPER CUP CRUSHING MACHINE 3
