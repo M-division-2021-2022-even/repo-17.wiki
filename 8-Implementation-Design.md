@@ -7,4 +7,5 @@
 # # Working and the visualization of the machine
 The machine has a Rotating wheel to rotate when the command to crush cups is provided with the help of the switches on the rotar. The connector pushes the rod where the cups then are crushed. There are also the motors attached to wheels which drive the wheels making rotations, wherein the loops are the paper cups switched to carry out the process of crushing. The machine has a steel frame where the housing for holding the rod and the rotating wheel is housed The sensors attached denoted colors red and blue to indicate the process of crushing is done or not.There's also storage options where the crushed papers are stored in it.
 
+![WhatsApp Image 2022-05-22 at 10 31 26 PM (1)](https://user-images.githubusercontent.com/104989035/169769697-cf337389-76be-4b9f-9231-308ad83f36ca.jpeg)
 
