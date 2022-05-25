@@ -14,7 +14,7 @@
    ||Ease to use|+|It is securable|
    ||Portability|+|Portable as it is small in size|
    ||Use of standard parts|-|Has used the parts with accuracy|
-   ||Cost|+|As per the cost, this is a good choice that we can fulfills the needs required|
+   ||Cost|+|As per the cost, this is a good choice that we can fulfil the needs required|
  |4|Safety|0|It is not very secure |
    ||Ease to use|0|It is not that easy compared to the selected design|
    ||Portability|0|It can not be easy to carry out everywhere we go|
