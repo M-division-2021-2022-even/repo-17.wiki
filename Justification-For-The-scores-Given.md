@@ -11,10 +11,10 @@
   ||Use of standard parts|0|Here parts are used up to their required extent|
   ||Cost|++|Affordable cost|
 |3|Safety|++|Design 3 is safe as it will sense the hand|
-   ||Ease to use|+|It is securable|
-   ||Portability|+|Portable as it is small in size|
-   ||Use of standard parts|-|Has used the parts with accuracy|
-   ||Cost|+|As per the cost, this is a good choice that we can fulfill the needs required|
+   ||Ease to use|+|It is not securable|
+   ||Portability|+|it is small in size|
+   ||Use of standard parts|-|It has no parts with to presume with accuracy|
+   ||Cost|+|As per the cost, this can be a bit expensive|
  |4|Safety|0|It is not very secure |
    ||Ease to use|0|It is not that easy compared to the selected design|
    ||Portability|0|It can not be easy to carry out everywhere we go|
