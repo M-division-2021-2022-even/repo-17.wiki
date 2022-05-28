@@ -10,7 +10,7 @@
   ||Probability|-|Not easy to port as compared to selected design|
   ||Use of standard parts|0|Here parts are used up to their required extent|
   ||Cost|++|Affordable cost|
-|3|Safety|++|Design 3 is safe as it will sense the hand|
+|3|Safety|++|It is safe as it will sense the hand|
    ||Ease to use|+|It is not securable|
    ||Portability|+|it is small in size|
    ||Use of standard parts|-|It has no parts with to presume with accuracy|
