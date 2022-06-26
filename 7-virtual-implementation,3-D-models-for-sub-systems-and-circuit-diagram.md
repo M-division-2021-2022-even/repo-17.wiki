@@ -7,6 +7,8 @@
 
 # 3D model of assembly of entire system
 ![3d](https://user-images.githubusercontent.com/105068878/175826074-9bce83bd-bf29-41d4-aa68-7df6faae271b.png)
+# Front view of 3D Model
+![front 3d](https://user-images.githubusercontent.com/105068878/175826257-9cedd836-3dda-4cce-9450-382a093d4ae6.png)
 
 # Circuits of the following system
 # circuit of sensor unit
