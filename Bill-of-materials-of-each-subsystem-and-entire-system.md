@@ -3,11 +3,11 @@
 |Sl.no|Sub System|Part name|Material with which the part is made|Discription of the part|Quantity required|price|
 |-----|----------|---------|------------------------------------|-----------------------|-----------------|-----|
 |1|Crushing Unit|Crusher|Acrylic|2KG|1|Rs.500|
-|2||Cylindrical stand|Plastic rods|5cm Long r=1cm|1|Rs=50|
-3||Cylindrical Pillar|Plastic rod|20cm Long R=1cm|4|Rs=100|
-4||Base|Wood|25cm*25cm*3cm|1|Rs=50|
+|2||Cylindrical stand|Plastic rods|5cm Long r=1cm|1|Rs.50|
+3||Cylindrical Pillar|Plastic rod|20cm Long R=1cm|4|Rs.100|
+4||Base|Wood|25cm*25cm*3cm|1|Rs.50|
 5||Roof|Wood|25cm*25cm*3cm|1|Rs.60|
-6||Dc motor|--|12V 10RPM|1|RS=600|
+6||Dc motor|--|12V 10RPM|1|RS.600|
 
 
 ## Display Unit
