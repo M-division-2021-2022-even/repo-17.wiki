@@ -1,12 +1,13 @@
 # 3D MODEL FOR SUBSYSTEM
 # 3D model of cup crushing unit
-![image](https://user-images.githubusercontent.com/104989035/175774115-2c427239-216b-41ba-925f-ef55beb05d19.png)
+![crushing unit](https://user-images.githubusercontent.com/105068878/175825977-3a14f36a-018e-4a01-b852-06751a34ef2a.png)
+
 # 3D model of motor unit
-![image](https://user-images.githubusercontent.com/104989035/175774174-e3aaf048-f606-4b31-a949-5ddedc2c4f1d.png)
-# 3d model of display unit
-![image](https://user-images.githubusercontent.com/104989035/175774208-05214647-70b5-4b28-bc9a-96cc0b1cd94a.png)
+![motor unit](https://user-images.githubusercontent.com/105068878/175826014-ff723f7d-096c-4fca-a295-d1ac5586e834.png)
+
 # 3D model of assembly of entire system
-![image](https://user-images.githubusercontent.com/104989035/175774258-469375fd-ffe1-4005-8fc6-815018c53f90.png)
+![3d](https://user-images.githubusercontent.com/105068878/175826074-9bce83bd-bf29-41d4-aa68-7df6faae271b.png)
+
 # Circuits of the following system
 # circuit of sensor unit
 ![image](https://user-images.githubusercontent.com/104989035/175774345-0d0bf1c2-5631-4970-a249-f466b4b26b2a.png)
