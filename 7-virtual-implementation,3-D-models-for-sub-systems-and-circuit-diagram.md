@@ -11,14 +11,14 @@
 ![front 3d](https://user-images.githubusercontent.com/105068878/175826257-9cedd836-3dda-4cce-9450-382a093d4ae6.png)
 
 # Circuits of the following system
-# cup handling unit
-![image](https://user-images.githubusercontent.com/104989035/175891196-fd050ab0-2cff-4f60-9ef3-6c899636a634.png)
-# crushing unit
-![image](https://user-images.githubusercontent.com/104989035/175891370-90fdb81e-eaa6-4aff-a19b-3d62250e8fca.png)
-# disposal unit
-![image](https://user-images.githubusercontent.com/104989035/175891537-65a72b24-4f6e-4856-ba1b-82805dd2324d.png)
+# circuit of sensor unit
+![image](https://user-images.githubusercontent.com/104989035/175894489-c9c92e2d-d28b-4679-b143-9352e3bc6828.png)
+# circuit of display unit
+![image](https://user-images.githubusercontent.com/104989035/175894594-3b1e7d9b-b359-4e9e-8177-f7d9be5d87d1.png)
+# circuit of motor unit
+![image](https://user-images.githubusercontent.com/104989035/175894677-d4c1d1ef-adb9-416f-9974-40fde8779ffa.png)
 # circuit of entire system
-![image](https://user-images.githubusercontent.com/104989035/175891636-bf132044-f0d0-4fef-87eb-eea500ac9b34.png)
+![image](https://user-images.githubusercontent.com/104989035/175894761-b6ce31cc-b6c5-44c7-9e80-325817093f8c.png)
 # flow chart
 # cup handling unit
 ![image](https://user-images.githubusercontent.com/104989035/175774533-1bbd26d5-b5b5-47d7-aa60-8da369852896.png)
