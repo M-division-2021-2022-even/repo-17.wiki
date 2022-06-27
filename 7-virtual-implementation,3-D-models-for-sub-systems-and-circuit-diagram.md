@@ -18,7 +18,9 @@
 # circuit of motor unit
 ![image](https://user-images.githubusercontent.com/104989035/175774422-a2aa2558-317c-4b49-a6a1-7494943a2b46.png)
 # circuit of entire system
-![image](https://user-images.githubusercontent.com/104989035/175774463-a520e90c-5dfe-45f2-a244-89e8e8307052.png)
+![image](https://user-images.githubusercontent.com/104989035/175887367-f576da3c-9155-4cc5-94b3-a0ade9446f70.png)
+
+
 # flow chart
 # cup handling unit
 ![image](https://user-images.githubusercontent.com/104989035/175774533-1bbd26d5-b5b5-47d7-aa60-8da369852896.png)
