@@ -15,13 +15,13 @@
 
 # Circuits of the following system
 # circuit of sensor unit
-![image](https://user-images.githubusercontent.com/104989035/175894489-c9c92e2d-d28b-4679-b143-9352e3bc6828.png)
+![image](https://user-images.githubusercontent.com/104989035/176200326-494b9756-b0ae-4602-9107-c0264445308a.png)
 # circuit of display unit
-![image](https://user-images.githubusercontent.com/104989035/175894594-3b1e7d9b-b359-4e9e-8177-f7d9be5d87d1.png)
+![image](https://user-images.githubusercontent.com/104989035/176200449-f7bd1e64-ff69-4d3f-a39f-b8dffc68569a.png)
 # circuit of motor unit
-![image](https://user-images.githubusercontent.com/104989035/175894677-d4c1d1ef-adb9-416f-9974-40fde8779ffa.png)
+![image](https://user-images.githubusercontent.com/104989035/176200575-e464804e-685e-4504-84af-5ee56eeca3ae.png)
 # circuit of entire system
-![image](https://user-images.githubusercontent.com/104989035/175894761-b6ce31cc-b6c5-44c7-9e80-325817093f8c.png)
+![image](https://user-images.githubusercontent.com/104989035/176200702-96367266-08d0-460e-96ae-ac058fb72e99.png)
 # flow chart
 # cup handling unit
 ![image](https://user-images.githubusercontent.com/104989035/175774533-1bbd26d5-b5b5-47d7-aa60-8da369852896.png)
