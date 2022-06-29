@@ -23,17 +23,14 @@
 # circuit of entire system
 ![image](https://user-images.githubusercontent.com/104989035/176200702-96367266-08d0-460e-96ae-ac058fb72e99.png)
 # flow chart
-# cup handling unit
-![image](https://user-images.githubusercontent.com/104989035/175774533-1bbd26d5-b5b5-47d7-aa60-8da369852896.png)
-# display unit
-![image](https://user-images.githubusercontent.com/104989035/175774575-9162a8b9-e459-4ebe-9049-edcb05e6532b.png)
 # Interface unit
-![image](https://user-images.githubusercontent.com/104989035/175774637-6029760e-9eb2-499a-8d44-95ae5357f9bb.png)
+![Screenshot (87)](https://user-images.githubusercontent.com/105198139/176334551-25d8cfb3-1cc3-41f5-b35a-711fdb5f5df6.png)
+# Cup handling unit
+![Screenshot (89)](https://user-images.githubusercontent.com/105198139/176334607-546b4992-df0f-44b5-b72c-844f800c4e5b.png)
+# Display unit
+![Screenshot (90)](https://user-images.githubusercontent.com/105198139/176334629-46a9816c-9f95-43f9-8e39-95d0b23d5a89.png)
+
 # Flow chart of entire system
-![image](https://user-images.githubusercontent.com/104989035/175774677-dc6e950e-2282-4c24-9475-5258a07b5a02.png)
-
-
-
-
+![image](https://user-images.githubusercontent.com/104989035/175774677-dc6e950e-2282-4c24-9475-5258a07b5a02.p
 
 
