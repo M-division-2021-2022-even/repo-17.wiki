@@ -31,6 +31,5 @@
 ![Screenshot (90)](https://user-images.githubusercontent.com/105198139/176334629-46a9816c-9f95-43f9-8e39-95d0b23d5a89.png)
 
 # Flow chart of entire system
-![image](https://user-images.githubusercontent.com/104989035/175774677-dc6e950e-2282-4c24-9475-5258a07b5a02.p
-
+![Screenshot (96)](https://user-images.githubusercontent.com/105198139/176445124-56055e3f-94f6-4bc6-b834-d0a47819a76f.png)
 
