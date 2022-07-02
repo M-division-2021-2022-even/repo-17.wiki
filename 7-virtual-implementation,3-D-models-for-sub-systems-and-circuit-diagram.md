@@ -15,13 +15,14 @@
 
 # Circuits of the following system
 # circuit of sensor unit
-![image](https://user-images.githubusercontent.com/104989035/176200326-494b9756-b0ae-4602-9107-c0264445308a.png)
+![image](https://user-images.githubusercontent.com/104989035/177007219-ca59643e-e45b-4b06-a471-96b050142114.png)
 # circuit of display unit
 ![image](https://user-images.githubusercontent.com/104989035/176200449-f7bd1e64-ff69-4d3f-a39f-b8dffc68569a.png)
 # circuit of motor unit
 ![image](https://user-images.githubusercontent.com/104989035/176200575-e464804e-685e-4504-84af-5ee56eeca3ae.png)
 # circuit of entire system
-![image](https://user-images.githubusercontent.com/104989035/176200702-96367266-08d0-460e-96ae-ac058fb72e99.png)
+![image](https://user-images.githubusercontent.com/104989035/177007202-a017642a-4fe7-4ecd-b56b-562f84b4b3ea.png)
+
 # flow chart
 # Interface unit
 ![Screenshot (87)](https://user-images.githubusercontent.com/105198139/176334551-25d8cfb3-1cc3-41f5-b35a-711fdb5f5df6.png)
