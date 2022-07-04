@@ -25,12 +25,12 @@
 
 # flow chart
 # Interface unit
-![Screenshot (87)](https://user-images.githubusercontent.com/105198139/176334551-25d8cfb3-1cc3-41f5-b35a-711fdb5f5df6.png)
+![Screenshot (107)](https://user-images.githubusercontent.com/105198139/177074750-2b78aa6b-8b7b-483e-a268-71632b301719.png)
 # Cup handling unit
 ![Screenshot (89)](https://user-images.githubusercontent.com/105198139/176334607-546b4992-df0f-44b5-b72c-844f800c4e5b.png)
 # Display unit
 ![Screenshot (90)](https://user-images.githubusercontent.com/105198139/176334629-46a9816c-9f95-43f9-8e39-95d0b23d5a89.png)
 
 # Flow chart of entire system
-![Screenshot (96)](https://user-images.githubusercontent.com/105198139/176445124-56055e3f-94f6-4bc6-b834-d0a47819a76f.png)
+![Screenshot (108)](https://user-images.githubusercontent.com/105198139/177075058-8cfdad26-bcea-4e20-8189-a25c148aaeb4.png)
 
