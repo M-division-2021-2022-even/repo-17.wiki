@@ -17,7 +17,8 @@
 # circuit of sensor unit
 ![image](https://user-images.githubusercontent.com/104989035/177007219-ca59643e-e45b-4b06-a471-96b050142114.png)
 # circuit of display unit
-![image](https://user-images.githubusercontent.com/104989035/176200449-f7bd1e64-ff69-4d3f-a39f-b8dffc68569a.png)
+![image](https://user-images.githubusercontent.com/104989035/181721471-4d6588fe-97da-4971-a448-02c508c78e25.png)
+
 # circuit of motor unit
 ![image](https://user-images.githubusercontent.com/104989035/176200575-e464804e-685e-4504-84af-5ee56eeca3ae.png)
 # circuit of entire system
