@@ -32,7 +32,8 @@
 # Cup handling unit
 ![Screenshot (89)](https://user-images.githubusercontent.com/105198139/176334607-546b4992-df0f-44b5-b72c-844f800c4e5b.png)
 # Display unit
-![Screenshot 2022-08-13 104214](https://user-images.githubusercontent.com/104989035/184469576-e8292e53-bd78-45b6-bb26-a13f4db6e362.png)
+![xx](https://user-images.githubusercontent.com/104989035/184469780-be7e47b5-8126-4535-a3f3-754158225a19.png)
+
 
 
 # Flow chart of entire system
