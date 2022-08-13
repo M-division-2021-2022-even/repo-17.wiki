@@ -30,7 +30,8 @@
 ![image](https://user-images.githubusercontent.com/104989035/184469631-a31b07a9-a072-47a8-8b1b-abe02bb54502.png)
 
 # Cup handling unit
-![Screenshot (89)](https://user-images.githubusercontent.com/105198139/176334607-546b4992-df0f-44b5-b72c-844f800c4e5b.png)
+![yy](https://user-images.githubusercontent.com/104989035/184469916-12050e08-b690-4469-8ab3-a12e96b6eb1c.png)
+
 # Display unit
 ![xx](https://user-images.githubusercontent.com/104989035/184469780-be7e47b5-8126-4535-a3f3-754158225a19.png)
 
