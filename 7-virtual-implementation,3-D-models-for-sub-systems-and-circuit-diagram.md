@@ -22,7 +22,8 @@
 # circuit of motor unit
 ![image](https://user-images.githubusercontent.com/104989035/176200575-e464804e-685e-4504-84af-5ee56eeca3ae.png)
 # circuit of entire system
-![image](https://user-images.githubusercontent.com/104989035/177007202-a017642a-4fe7-4ecd-b56b-562f84b4b3ea.png)
+![Screenshot 2022-08-13 101645](https://user-images.githubusercontent.com/104989035/184468924-6fdc93f2-6471-470d-97f6-72cc45e431c2.png)
+
 
 # flow chart
 # Interface unit
