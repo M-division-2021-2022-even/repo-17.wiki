@@ -27,7 +27,8 @@
 
 # flow chart
 # Interface unit
-![Screenshot (107)](https://user-images.githubusercontent.com/105198139/177074750-2b78aa6b-8b7b-483e-a268-71632b301719.png)
+![image](https://user-images.githubusercontent.com/104989035/184469631-a31b07a9-a072-47a8-8b1b-abe02bb54502.png)
+
 # Cup handling unit
 ![Screenshot (89)](https://user-images.githubusercontent.com/105198139/176334607-546b4992-df0f-44b5-b72c-844f800c4e5b.png)
 # Display unit
