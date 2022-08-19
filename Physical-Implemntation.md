@@ -21,6 +21,10 @@ STATEMENT: The last sprint is for the indication. The indication unit where it d
 
 ![image](https://user-images.githubusercontent.com/104989035/184472874-74e0d63a-adb1-48d9-9e35-4b7d7e7537a6.png)
 ![image](https://user-images.githubusercontent.com/104989035/184472879-f3750f87-7fda-4d68-8dbe-b9bab1659e79.png)
+## BILL OF MATERIAL
+![image](https://user-images.githubusercontent.com/104989035/185547505-9c20bf95-a626-4877-8914-2909ae10dfea.png)
+
+
 
 
 
